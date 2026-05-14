@@ -1,19 +1,26 @@
+/**
+ * style.scss
+ * Only structural and layout styles go here. 
+ * Colors and fonts are handled dynamically via render.php.
+ */
+
 .wp-block-create-block-speed-hud {
     #vitals-hud {
+        // Layout & Positioning
         position: fixed;
         bottom: 20px;
         right: 20px;
-        background: rgba(18, 18, 18, 0.95);
-        color: #f7996e;
         padding: 15px;
-        font-family: 'IBM Plex Mono', monospace;
         font-size: 12px;
         border-radius: 4px;
         z-index: 999999;
-        border: 1px solid #f7996e;
-        transition: transform 0.5s ease, opacity 0.5s ease;
         pointer-events: none;
-        box-shadow: 8px 8px 0px rgba(247, 153, 110, 0.1);
+        
+        // Motion
+        transition: transform 0.5s ease, opacity 0.5s ease;
+        
+        // Shadow (Using a subtle semi-transparent black so it works on any color)
+        box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.2);
 
         &.hud-hidden {
             transform: translateX(150%);
@@ -27,7 +34,7 @@
             margin: 5px 0;
             
             span:first-child {
-                opacity: 0.5;
+                opacity: 0.75; // Keeps the labels slightly dimmer than the values
                 font-size: 10px;
                 text-transform: uppercase;
             }

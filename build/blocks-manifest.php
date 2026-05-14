@@ -9,7 +9,17 @@ return array(
 		'title' => 'Speed Hud',
 		'category' => 'widgets',
 		'icon' => 'smiley',
-		'description' => 'Example block scaffolded with Create Block tool.',
+		'description' => 'Hud displayed on lower right of viewport to display page load speed.',
+		'attributes' => array(
+			'textColor' => array(
+				'type' => 'string',
+				'default' => '#f7996e'
+			),
+			'backgroundColor' => array(
+				'type' => 'string',
+				'default' => 'rgba(18, 18, 18, 0.95)'
+			)
+		),
 		'example' => array(
 			
 		),
